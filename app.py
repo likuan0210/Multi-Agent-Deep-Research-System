@@ -534,7 +534,7 @@ if st.session_state.running and not st.session_state.done:
                 "messages": [("user", f"""
 Search for information about: {topic_val}
 
-Use the web_search tool.
+Use the search_web tool..
 
 Among all search results, select ONLY the 3 most relevant sources.
 
